@@ -1,0 +1,7 @@
+aiohttp>=3.8.0
+websockets>=11.0.0
+aiosqlite>=0.18.0
+numpy>=1.21.0
+pytz>=2021.3
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
